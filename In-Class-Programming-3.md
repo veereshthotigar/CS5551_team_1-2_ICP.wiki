@@ -27,7 +27,7 @@ Followed MVC model and segregated the code to javascript, stylesheet, views and 
 Below screenshot illustrates the main index file which loads all the necessary stylesheets and JS files. 
 ![](https://github.com/veereshthotygar/CS5551_team_1-2_ICP/blob/master/ICP_3/docs/1.view.png)
 
-Below screenshot illustrates the home and chils view part of the application.
+Below screenshot illustrates the home and child view part of the application.
 ![](https://github.com/veereshthotygar/CS5551_team_1-2_ICP/blob/master/ICP_3/docs/2.view.png)
 
 Below screenshot illustrates the core logic wherein two controllers namely homeCtrl and childCtrl resides.
