@@ -37,10 +37,19 @@ Then in TranslateActivity.java file added logOut() public method and added the b
 ![](https://github.com/veereshthotigar/CS5551_team_1-2_ICP/blob/master/ICP_4/docs/logic3.PNG)
 
 ## Input and Output :
+Launch the application in the device.
 ![](https://github.com/veereshthotigar/CS5551_team_1-2_ICP/blob/master/ICP_4/docs/login.png)
+
+Type credentials other than the right ones and click sign in, prints an error message.
 ![](https://github.com/veereshthotigar/CS5551_team_1-2_ICP/blob/master/ICP_4/docs/failure.png)
+
+Type right credentials and click sign in button, home page is launched.
 ![](https://github.com/veereshthotigar/CS5551_team_1-2_ICP/blob/master/ICP_4/docs/launch.png)
+
+select English from the first dropdown, select Japanese from the second dropdown and type meaningful word or sentence in English then click translate button.
 ![](https://github.com/veereshthotigar/CS5551_team_1-2_ICP/blob/master/ICP_4/docs/output1.png)
+
+select Japanese from the first dropdown, select English from the second dropdown and type meaningful word or sentence in Japanese then click translate button.
 ![](https://github.com/veereshthotigar/CS5551_team_1-2_ICP/blob/master/ICP_4/docs/output2.png)
 
 ## Conclusion :
