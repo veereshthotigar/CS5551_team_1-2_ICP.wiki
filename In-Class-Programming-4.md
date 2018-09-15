@@ -1,1 +1,51 @@
-Hello
+## Team Details :
+* Veeresha M Thotigar ; Class Id 53
+* Sai Sampath Kumar ; Class Id 41
+
+## Objective :
+* Creating Android  Device Emulator 
+* Understanding  Android  Directory structures
+* Android  Programming  Basics
+* Request/Response  handling  in Android  App
+* Run Android  App in emulator/device
+
+## Approach :
+The basic android development was started using android studio IDE, very first started with creating the basic hello world application and played with input texts and buttons along with there attributes.
+
+For the in the class programming assignment, started playing with source code by adding two spinners for selecting language from and to respectively. Added controller logic to access the data from input fields.
+
+## Code Explanation :
+1. Change of credentials,
+The very first thing I did is changing up the validation logic, in LoginActivity.java --> checkCredentials() method rewrote the condition to other credentials.
+![](https://github.com/veereshthotigar/CS5551_team_1-2_ICP/blob/master/ICP_4/docs/loginCredentials.PNG)
+
+2. Adding multiple language selection,
+In content_translate.xml file drag and dropped the two spinner containers one to select source and one to destination language. Added unique ID's to each of them as spinnerSrc and spinnerDest.
+![](https://github.com/veereshthotigar/CS5551_team_1-2_ICP/blob/master/ICP_4/docs/view1.PNG)
+
+In TranslateActivity.java file, declared dropdownSrc, dropdownDest Spinner objects to access two inputs respectively. In onCreate function the array of available languages are set to this 2 spinners.
+![](https://github.com/veereshthotigar/CS5551_team_1-2_ICP/blob/master/ICP_4/docs/logic1.PNG)
+
+In TranslateActivity.java file -> translateText() method, added the logic to handle this inputs and concatenated the selected inputs along with text to translate to the url.
+![](https://github.com/veereshthotigar/CS5551_team_1-2_ICP/blob/master/ICP_4/docs/logic2.PNG)
+
+3. Logout from home to login activity.
+In content_translate.xml file drag and dropped dropped button for log out under the translate button, added the attribute onClick with value logOut().
+![](https://github.com/veereshthotigar/CS5551_team_1-2_ICP/blob/master/ICP_4/docs/view2.PNG)
+
+Then in TranslateActivity.java file added logOut() public method and added the below logic.
+![](https://github.com/veereshthotigar/CS5551_team_1-2_ICP/blob/master/ICP_4/docs/logic3.PNG)
+
+## Input and Output :
+![](https://github.com/veereshthotigar/CS5551_team_1-2_ICP/blob/master/ICP_4/docs/login.png)
+![](https://github.com/veereshthotigar/CS5551_team_1-2_ICP/blob/master/ICP_4/docs/failure.png)
+![](https://github.com/veereshthotigar/CS5551_team_1-2_ICP/blob/master/ICP_4/docs/launch.png)
+![](https://github.com/veereshthotigar/CS5551_team_1-2_ICP/blob/master/ICP_4/docs/output1.png)
+![](https://github.com/veereshthotigar/CS5551_team_1-2_ICP/blob/master/ICP_4/docs/output2.png)
+
+## Conclusion :
+Learnt the very first basic development of android application, learnt how to run and emulate the application both on emulator and device.
+
+## References :
+* https://developer.android.com/training/basics/firstapp/creating-project
+* https://alvinalexander.com/search/node?keys=andriod%20cheat%20sheet
