@@ -30,7 +30,7 @@ In TranslateActivity.java file -> translateText() method, added the logic to han
 ![](https://github.com/veereshthotigar/CS5551_team_1-2_ICP/blob/master/ICP_4/docs/logic2.PNG)
 
 3. Logout from home to login activity.
-In content_translate.xml file drag and dropped dropped button for log out under the translate button, added the attribute onClick with value logOut().
+In content_translate.xml file drag and dropped button for log out under the translate button, added the attribute onClick with value logOut().
 ![](https://github.com/veereshthotigar/CS5551_team_1-2_ICP/blob/master/ICP_4/docs/view2.PNG)
 
 Then in TranslateActivity.java file added logOut() public method and added the below logic.
@@ -60,13 +60,13 @@ Learnt the very first basic development of android application, learnt how to ru
 * https://alvinalexander.com/search/node?keys=andriod%20cheat%20sheet
 
 ## Bonus :
-1.  Differentiate –Linear, Framed, Relative & Constrained layouts.
+1.  Differentiate –Linear, Framed, Relative & Constrained layouts. 
 In Linear layout, children containers are organised in linear or vertical fashion.
 In Relative layout, children containers can be traced easily. Just like tree structure.
 In Framed layouts, to load child one above another, like cards inside a frame, we can place one above another or anywhere inside the frame.
 In Constrained layouts, is similar to a Relative Layout in that it uses relations to position and size widgets, but has additional flexibility and is easier to use in the Layout Editor.
 
-2. Differentiate –implicit and explicit intent
+2. Differentiate –implicit and explicit intent, 
 explicit intents are used to call application activity whereas implicit intents are used to call system level activity to choose the target.
 
 3. Do the android apps have main() –Justify your answer in either  case
