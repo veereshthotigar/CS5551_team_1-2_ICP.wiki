@@ -12,7 +12,7 @@
 ## Approach :
 The basic android development was started using android studio IDE, very first started with creating the basic hello world application and played with input texts and buttons along with there attributes.
 
-For the in the class programming assignment, started playing with source code by adding two spinners for selecting language from and to respectively. Added controller logic to access the data from input fields.
+For the in the class programming assignment, started developing using source code by adding two spinners for selecting language from and to respectively. Added controller logic to access the data from input fields.
 
 ## Code Explanation :
 1. Change of credentials,
