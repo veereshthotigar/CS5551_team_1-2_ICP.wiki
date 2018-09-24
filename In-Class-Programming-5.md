@@ -13,8 +13,9 @@
 ### Course: CS5551-Advanced Software Engineering.
 
 ***
-
+## Objective:
 The assignment is about creating Android application showing marker with details of current latitude and longitude using map activity.
+
 1. Started with new andriod project using andriod studio. Added an Google map activity to the project.
 
 ![](https://github.com/veereshthotigar/CS5551_team_1-2_ICP/blob/master/ICP_5/documents/mapsActivity.PNG)
@@ -50,10 +51,12 @@ defined the private function to request run-time permission to grant/deny the us
 **Video Link :** https://youtu.be/oaSSb93iQPM
 
 ## Conclusion:
-
 We learnt to build the Android application that shows the currents application with latitude and longitude on the marker.
 
 ## References:
 * https://developer.android.com/docs/
 * https://developers.google.com/maps/documentation/android-sdk/current-place-tutorial
 * https://developers.google.com/maps/documentation/android-sdk/signup
+
+## Partner Wiki Page:
+https://github.com/saisampathkumar/CS5551_41_ICP/wiki/In-Class-Programming-5
