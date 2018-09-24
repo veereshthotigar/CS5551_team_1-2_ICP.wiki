@@ -14,12 +14,12 @@
 
 ***
 
-The assignment is about creating andriod application showing marker with details of current latitude and longitude using map activity.
+The assignment is about creating Android application showing marker with details of current latitude and longitude using map activity.
 1. Started with new andriod project using andriod studio. Added an Google map activity to the project.
 
 ![](https://github.com/veereshthotigar/CS5551_team_1-2_ICP/blob/master/ICP_5/documents/mapsActivity.PNG)
 
-2. Generated API key from google account and also enabled the maps for andriod application, then copied the same API key to google_maps_api.xml file.
+2. Generated API key from google account and also enabled the maps for Android application, then copied the same API key to google_maps_api.xml file.
  
 ![](https://github.com/veereshthotigar/CS5551_team_1-2_ICP/blob/master/ICP_5/documents/key.PNG)
 
@@ -27,7 +27,7 @@ The assignment is about creating andriod application showing marker with details
 
 ![](https://github.com/veereshthotigar/CS5551_team_1-2_ICP/blob/master/ICP_5/documents/manifest.PNG)
 
-defined the private function to request runtime permission to grant/deny the use of location permission. Below to that overridden the onRequestPermissionsResult() function.
+defined the private function to request run-time permission to grant/deny the use of location permission. Below to that overridden the onRequestPermissionsResult() function.
 
 ![](https://github.com/veereshthotigar/CS5551_team_1-2_ICP/blob/master/ICP_5/documents/locationPermission.PNG)
 
@@ -51,7 +51,7 @@ defined the private function to request runtime permission to grant/deny the use
 
 ## Conclusion:
 
-We learnt to build the andriod application that shows the currents application with latitude and longitude on the marker.
+We learnt to build the Android application that shows the currents application with latitude and longitude on the marker.
 
 ## References:
 * https://developer.android.com/docs/
