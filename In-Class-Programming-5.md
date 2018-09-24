@@ -23,19 +23,19 @@ The assignment is about creating andriod application showing marker with details
  
 ![](https://github.com/veereshthotigar/CS5551_team_1-2_ICP/blob/master/ICP_5/documents/key.PNG)
 
-3. Added the location permission for the application in manifest file.
+3. Placed the location permission for the application in manifest file.
 
 ![](https://github.com/veereshthotigar/CS5551_team_1-2_ICP/blob/master/ICP_5/documents/manifest.PNG)
 
-added the private function to request runtime permission to grant/deny the use of location permission. Below to that overridden the onRequestPermissionsResult() function.
+defined the private function to request runtime permission to grant/deny the use of location permission. Below to that overridden the onRequestPermissionsResult() function.
 
 ![](https://github.com/veereshthotigar/CS5551_team_1-2_ICP/blob/master/ICP_5/documents/locationPermission.PNG)
 
-4. Added the fragment element file to the activity file.
+4. Placed the fragment element for maps in the activity file.
 
 ![](https://github.com/veereshthotigar/CS5551_team_1-2_ICP/blob/master/ICP_5/documents/view.PNG)
 
-5. Private function showCurrentLocation() been defined to set the markers in the current location.
+5. Defined the private function showCurrentLocation() to set the markers in the current location.
 
 ![](https://github.com/veereshthotigar/CS5551_team_1-2_ICP/blob/master/ICP_5/documents/showCurrentLocation.PNG)
 
